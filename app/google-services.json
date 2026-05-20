@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "375902547969",
+    "project_id": "projeto-aula-65bf5",
+    "storage_bucket": "projeto-aula-65bf5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375902547969:android:b92675c95d63e9a8d59000",
+        "android_client_info": {
+          "package_name": "com.example.apptreinos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAfdq-cIYMkLQ_PALXEDJ7br9XnWVBjjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375902547969:android:c65466f78f97baa4d59000",
+        "android_client_info": {
+          "package_name": "com.example.aula2204"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAfdq-cIYMkLQ_PALXEDJ7br9XnWVBjjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
